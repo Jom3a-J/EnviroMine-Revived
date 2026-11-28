@@ -5,6 +5,19 @@ Paste the section for the version you are uploading into CurseForge's "Changelog
 
 ---
 
+## 1.0.2
+
+**Small update. No gameplay changes.**
+
+- The mod now has its own logo in the in-game mod list (Mods → EnviroMine Revived).
+
+Your saved stats and config files carry over as they are. Replace the old jar with this one on
+both the client and the server.
+
+Requires Minecraft 1.21.1 and NeoForge 21.1.267 or newer.
+
+---
+
 ## 1.0.1
 
 **Small update. No gameplay changes.**

@@ -19,6 +19,9 @@ displayName="${mod_name}"
 # Homepage link in the in-game mod list.
 displayURL="https://github.com/Jom3a-J/EnviroMine-Revived"
 
+# Logo in the in-game mod list (path from the root of the jar, i.e. src/main/resources).
+logoFile="enviromine_revived_logo.png"
+
 # Attribution required by CC BY-NC-SA 4.0. Keep this in sync with README.md and LICENSE.
 credits="Based on EnviroMine for Minecraft 1.7.10 by Funwayguy, thislooksfun, GenDeathrow and Timbucktato, with contributions from Anton, Mrkwtkr, TheVikingWarrior, Vexatos, LorenzoDCC and Ken (https://github.com/EnviroMine/EnviroMine-1.7), used under CC BY-NC-SA 4.0. This is an unofficial port and is not endorsed by the original authors."
 authors="${mod_authors}"

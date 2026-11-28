@@ -1,6 +1,6 @@
 # Roadmap
 
-## v1 (1.0.0 released; 1.0.1 adds metadata links)
+## v1 (1.0.0 released; 1.0.1 adds metadata links; 1.0.2 adds the logo)
 
 | Milestone | Content | Status |
 |---|---|---|
