@@ -7,6 +7,8 @@ EnviroMine Revived brings back the temperature and hydration systems of the clas
 Temperate biomes need no attention at all. Deserts, snowfields, mountain peaks and the Nether
 become places you prepare for: bring water, wear warm clothes, light a fire.
 
+![Snowfall in a spruce forest: "You are freezing. Find warmth" and the Hypothermia effect](https://raw.githubusercontent.com/Jom3a-J/EnviroMine-Revived/main/docs/images/hypothermia.gif)
+
 ---
 
 ## Features
@@ -24,6 +26,13 @@ Your body temperature slowly follows how warm or cold your surroundings feel. Th
 
 Changes happen over minutes, not seconds, so you always have time to react.
 
+![Noon in the desert with the HUD running hot](https://raw.githubusercontent.com/Jom3a-J/EnviroMine-Revived/main/docs/images/desert-heat-warning.png)
+
+Light a campfire and the faint marker on the temperature scale, which shows where your body
+temperature is heading, swings from freezing toward comfortable:
+
+![Placing a campfire in the snow](https://raw.githubusercontent.com/Jom3a-J/EnviroMine-Revived/main/docs/images/campfire-warmth.gif)
+
 ### 💧 Hydration
 Hydration drains over about an hour of play, faster when you are hot, sprinting, or in a desert by
 day. Sweating keeps you cool as long as you stay well hydrated.
@@ -38,6 +47,12 @@ day. Sweating keeps you cool as long as you stay well hydrated.
 - **Boil your water**: a cauldron over a campfire, fire, magma or lava always gives clean water.
 - No new bottle items: a vanilla water bottle simply shows its water type in the tooltip.
 
+![Dirty, salt and cold water bottle tooltips](https://raw.githubusercontent.com/Jom3a-J/EnviroMine-Revived/main/docs/images/water-types.png)
+
+Each sip from a cauldron lowers it by one level and refills the hydration bar:
+
+![Drinking from a cauldron over a campfire](https://raw.githubusercontent.com/Jom3a-J/EnviroMine-Revived/main/docs/images/drinking-from-cauldron.gif)
+
 ### ⚠️ Clear warnings, gentle consequences
 - **Level 1:** a warning on screen and a colour change on the HUD. Nothing else.
 - **Level 2:** a mild effect. Heatstroke weakens you, Hypothermia slows you down, Dehydration does both.
@@ -45,6 +60,10 @@ day. Sweating keeps you cool as long as you stay well hydrated.
   Peaceful, it stops at 5 hearts on Easy and half a heart on Normal.
 
 Fire Resistance protects you from heatstroke.
+
+![The level 1 heat warning](https://raw.githubusercontent.com/Jom3a-J/EnviroMine-Revived/main/docs/images/heat-warning.gif)
+
+![Level 2 in the snow: the Hypothermia effect](https://raw.githubusercontent.com/Jom3a-J/EnviroMine-Revived/main/docs/images/snow-hypothermia.png)
 
 ### 🖥️ Compact HUD
 One slim row above your hunger bar:
@@ -79,6 +98,8 @@ Drinking, a fire nearby or the right clothes push these times back, or prevent p
 - **In game:** both are editable under Mods → EnviroMine Revived → Config.
 - **Data packs:** set the heat of any block, the effect of any worn item, and per-biome
   temperature, water type or thirst. Tags work too, so modded content is easy to support.
+
+![The in-game config screen](https://raw.githubusercontent.com/Jom3a-J/EnviroMine-Revived/main/docs/images/config-temperature.png)
 
 ---
 
